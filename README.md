@@ -322,5 +322,5 @@ vi coverage/detail_report.txt
 | **University** | FPT University                                    |
 | **Major**      | Semiconductor IC Design                           |
 | **Cohort**     | 2024 – 2028                                       |
-| **Type**       | Individual Project                                |
-| **Supervisor** | Instructor — Phạm Thiều Khang - From ICTC Center  |
+| **Type**       | Course project (individual)                       |
+| **Tranning**   |  ICTC Center                                      |
